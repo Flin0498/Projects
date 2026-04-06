@@ -99,7 +99,9 @@ This extension was developed as a project for the 《CS250 Software Engineering�
 ![Figure 6: Lock Screen Interface](docs/images/lock_screen.jpg)
 *(Please upload the screenshot here and name it `lock_screen.jpg`)*
 
+
 ---
+
 
 <h2 id="simplified-chinese">简体中文</h2>
 
