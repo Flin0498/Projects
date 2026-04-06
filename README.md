@@ -43,11 +43,11 @@ This extension was developed as a project for the 《CS250 Software Engineering�
 | **Content Script** | DOM listeners and `MutationObserver` for injecting UI elements into dynamic Single-Page Applications (SPAs). |
 
 ### 4. Installation
-1. Clone or download this repository.
-2. Open the Chrome browser and navigate to `chrome://extensions/`.
-3. Enable "Developer mode" in the top-right corner.
-4. Click "Load unpacked" and select the project's root directory (the one containing `manifest.json`).
-5. Pin the extension to the toolbar for easy access.
+*   Clone or download this repository.
+*   Open the Chrome browser and navigate to `chrome://extensions/`.
+*   Enable "Developer mode" in the top-right corner.
+*   Click "Load unpacked" and select the project's root directory (the one containing `manifest.json`).
+*   Pin the extension to the toolbar for easy access.
 
 ### 5. Display of Plugin Usage
 
@@ -137,11 +137,11 @@ This extension was developed as a project for the 《CS250 Software Engineering�
 | **内容脚本** | DOM监听器和 `MutationObserver`，用于在动态单页应用(SPA)中注入UI元素。 |
 
 ### 4. 安装指南
-1. 克隆或下载此代码仓库。
-2. 打开 Chrome 浏览器并访问 `chrome://extensions/`。
-3. 在页面右上角启用“开发者模式”。
-4. 点击“加载已解压的扩展程序”，并选择本项目的根目录（包含 `manifest.json` 的文件夹）。
-5. 将扩展程序固定到工具栏以便访问。
+*   克隆或下载此代码仓库。
+*   打开 Chrome 浏览器并访问 `chrome://extensions/`。
+*   在页面右上角启用“开发者模式”。
+*   点击“加载已解压的扩展程序”，并选择本项目的根目录（包含 `manifest.json` 的文件夹）。
+*   将扩展程序固定到工具栏以便访问。
 
 ### 5. 插件使用展示
 
@@ -192,4 +192,3 @@ This extension was developed as a project for the 《CS250 Software Engineering�
 
 ![图 6: 锁屏界面](docs/images/lock_screen.jpg)
 *(请在此处上传截图，并命名为 `lock_screen.jpg`)*
-
