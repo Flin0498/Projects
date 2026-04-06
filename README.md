@@ -179,13 +179,6 @@ This project is for educational purposes. (MIT License / MUST Courseware)
 ![锁屏界面](docs/images/lock_screen.jpg)
 *(注：请在 `docs/images/` 文件夹下放置锁屏页面的截图，并确保文件名为 `lock_screen.jpg`)*
 
-### 👨‍💻 开发团队
-**澳门科技大学 (MUST)**
-*   刘雨坤
-*   陶伟豪
-*   吴嘉伟
-*   王文轩
-*   邓燊
 
 ### 📄 License
 This project is for educational purposes. (MIT License / MUST Courseware)
