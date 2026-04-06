@@ -5,87 +5,99 @@
 [![Vanilla JS](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](#)
 [![IndexedDB](https://img.shields.io/badge/Database-IndexedDB-blue?style=flat-square)](#)
 
-[English](#English) | [Simplified Chinese](#simplified-chinese)
+[English](#english) | [Simplified Chinese](#simplified-chinese)
 
 ---
 
 <h2 id="english">English</h2>
 
-### 📖 Abstract
-The **AI Conversation Curator (ACC)** (Project Name: AI Response Manager) is a browser extension designed to address the pain points of lengthy and difficult-to-retrieve AI conversation histories. The system allows users to selectively save answer fragments from AI dialogue platforms (such as ChatGPT, DeepSeek, Kimi, Google AI Studio, etc.) and intelligently retrieve and manage them through a local database.
+### 1. Abstract
+The **AI Conversation Curator (ACC)** is a browser extension that solves the challenge of managing lengthy and difficult-to-retrieve AI conversation histories. It enables users to selectively save answer fragments from various AI dialogue platforms (e.g., ChatGPT, DeepSeek, Kimi, AI Studio) and provides features for intelligent retrieval and management through a local database.
 
-Developed as a project for the course 《Software Engineering》 at the **Macau University of Science and Technology (MUST)**.
+This extension was developed as a project for the 《Software Engineering》 course at the **Macau University of Science and Technology (MUST)**.
 
-### ✨ Core Features
-*   **Selective Saving:** Two saving modes available:
-    1.  **In-Bubble Saving:** Click the custom button injected directly into the AI's answer bubble to save the entire response (retaining Markdown formatting).
-    2.  **Selection Saving:** A floating widget appears when you highlight specific text, perfect for saving exact snippets.
-*   **Privacy-First Local Storage:** Zero cloud dependencies. All data is securely persisted locally using `IndexedDB`.
-*   **Intelligent Source Tracing:** One-click "Source" button to jump back to the exact conversation. Uses a smart fallback positioning strategy (Official ID -> DOM Index -> DNA Text Matching) with highlight animations.
-*   **Powerful Dashboard:** 
-    *   Full-text and keyword search.
-    *   Grid view with collapsible long-text previews.
-    *   Bulk selection and one-click deletion.
-    *   Customizable entry titles.
-*   **User & Settings System:**
-    *   Mock Login/Signup system with lock-screen functionality.
-    *   Profile management (Avatar, Name, Gender).
-    *   UI Customization: Dark/Light mode toggle, global font-size adjustment slider.
-    *   Built-in network latency tester.
+### 2. Core Functions
+*   **Selective Saving:**
+    *   Save an entire AI response, with Markdown formatting retained, using the 'Save to ACC' button injected below each answer.
+    *   Save a specific portion of text using the floating 'Save Selected' button that appears upon text selection.
+*   **Local Data Persistence:** All data is stored locally in IndexedDB, ensuring user privacy and security with no cloud dependencies.
+*   **Intelligent Source Tracing:** A 'Source' button on each saved entry provides a one-click link back to the original conversation. The feature automatically scrolls to the text's original position and applies a temporary highlight.
+*   **Dashboard Management:**
+    *   A comprehensive dashboard for viewing all saved entries.
+    *   Supports full-text and keyword search.
+    *   Allows users to expand content, edit titles, and delete entries.
+    *   Includes functionality for batch selection and deletion of multiple entries.
+*   **User and UI Settings:**
+    *   A complete user authentication system with registration, login, and a screen lock feature.
+    *   Account management features, including account switching and deletion.
+    *   UI customization options, such as theme (Light/Dark mode) and font size adjustment.
+    *   A built-in utility for network speed measurement.
 
-### 🛠 Tech Stack
-| Component | Technology / Method |
+### 3. Technical Architecture
+| Component | Technology |
 | :--- | :--- |
-| **Core Framework** | Manifest V3 Browser Extension Standard |
-| **Language** | Vanilla JavaScript (ES6+), HTML5, CSS3 (No heavy framework dependencies) |
-| **Database** | IndexedDB (Encapsulated with Promise-based native API) |
-| **Background** | Service Worker (`background.js`) for transaction and message routing |
-| **DOM Manipulation** | `MutationObserver` for dynamic SPA page injection (`content-script.js`) |
+| **Framework** | Manifest V3 Browser Extension Standard |
+| **Language** | JavaScript ES6+ (Lightweight, native JS with no heavy dependencies) |
+| **Database** | IndexedDB with a Promise-based wrapper for asynchronous transactions. |
+| **Background Script** | Service Worker architecture for data transactions and message routing. |
+| **Content Script** | DOM listeners and `MutationObserver` for injecting UI elements into dynamic Single-Page Applications (SPAs). |
 
-### 🚀 Installation
-1. Clone or download this repository to your local machine.
-2. Open Google Chrome (or Edge) and navigate to `chrome://extensions/`.
-3. Enable **"Developer mode"** in the top right corner.
-4. Click **"Load unpacked"** and select the folder containing this project (the folder with the `manifest.json` file).
-5. Pin the extension to your browser toolbar for easy access.
+### 4. Installation
+1. Clone or download this repository.
+2. Open the Chrome browser and navigate to `chrome://extensions/`.
+3. Enable "Developer mode" in the top-right corner.
+4. Click "Load unpacked" and select the project's root directory (the one containing `manifest.json`).
+5. Pin the extension to the toolbar for easy access.
 
-### 📸 Usage & Screenshots
+### 5. Display of Plugin Usage
 
-#### 1. Registration & Login
-Password requirements: At least 8 characters and one uppercase letter.
+<br>
 
-![Register and Login](docs/images/login_register.jpg)
-*(Note for uploader: Please place the screenshot of the login/registration page here and ensure it is named `login_register.jpg`)*
+**Figure 1: Registration and Login**
+*   The system provides a user interface for account registration and login. Password policies require at least 8 characters, including one uppercase letter.
 
-#### 2. Select Text and Saving
-Use the injected save button in the chat or the floating widget for highlighted text.
+![Figure 1: Registration and Login Interface](docs/images/login_register.jpg)
+*(Please upload the screenshot here and name it `login_register.jpg`)*
 
-![Save Features](docs/images/saving_text.jpg)
-*(Note for uploader: Please place the screenshot of the save button and floating widget here and ensure it is named `saving_text.jpg`)*
+<br>
 
-#### 3. Dashboard Management & Batch Delete
-View all saved cards, edit titles, select multiple entries for batch deletion, or clear all.
+**Figure 2: Text Selection and Saving**
+*   Users can save content either by clicking the button injected into the AI response or by using the floating button after selecting text.
 
-![Dashboard Management](docs/images/dashboard_management.jpg)
-*(Note for uploader: Please place the screenshot of the dashboard grid and batch select feature here and ensure it is named `dashboard_management.jpg`)*
+![Figure 2: Saving Features](docs/images/saving_text.jpg)
+*(Please upload the screenshot here and name it `saving_text.jpg`)*
 
-#### 4. Smart Tracing (Source Redirection)
-Clicking the "Source" button automatically opens the original URL, scrolls to the exact location of the saved text, and highlights it.
+<br>
 
-![Smart Tracing](docs/images/source_tracing.jpg)
-*(Note for uploader: Please place the screenshot showing the text highlight jump effect here and ensure it is named `source_tracing.jpg`)*
+**Figure 3: Dashboard for Content Management**
+*   The dashboard displays all saved entries. Users can edit titles, search for content, and perform batch deletion operations.
 
-#### 5. Settings, Font & Theme Switching
-Switch between Light/Dark mode, adjust the reading font size, and test network speed.
+![Figure 3: Dashboard and Batch Operations](docs/images/dashboard_management.jpg)
+*(Please upload the screenshot here and name it `dashboard_management.jpg`)*
 
-![Settings and Theme](docs/images/settings_theme.jpg)
-*(Note for uploader: Please place the screenshot of the settings page and dark mode here and ensure it is named `settings_theme.jpg`)*
+<br>
 
-#### 6. Lock Screen & Account Switching
-Lock your dashboard for privacy or switch between mock accounts.
+**Figure 4: Source Redirection and Highlighting**
+*   Clicking the 'Source' button redirects the user to the original webpage, scrolls to the saved content, and applies a visual highlight.
 
-![Lock Screen](docs/images/lock_screen.jpg)
-*(Note for uploader: Please place the screenshot of the lock screen UI here and ensure it is named `lock_screen.jpg`)*
+![Figure 4: Source Tracing and Highlighting](docs/images/source_tracing.jpg)
+*(Please upload the screenshot here and name it `source_tracing.jpg`)*
+
+<br>
+
+**Figure 5: UI Customization**
+*   The settings panel allows users to switch between light and dark themes, adjust the global font size, and measure network speed.
+
+![Figure 5: Theme and Font Settings](docs/images/settings_theme.jpg)
+*(Please upload the screenshot here and name it `settings_theme.jpg`)*
+
+<br>
+
+**Figure 6: Lock Screen and Account Management**
+*   The application includes a lock screen for privacy and allows users to switch between different accounts.
+
+![Figure 6: Lock Screen Interface](docs/images/lock_screen.jpg)
+*(Please upload the screenshot here and name it `lock_screen.jpg`)*
 
 
 ### 📄 License
@@ -95,82 +107,93 @@ This project is for educational purposes. (MIT License / MUST Courseware)
 
 <h2 id="simplified-chinese">简体中文</h2>
 
-### 📖 项目简介
-**AI Conversation Curator (ACC)**（项目名称：AI Response Manager）是一款浏览器扩展程序，旨在解决 AI 对话历史冗长、难以检索的痛点。该系统允许用户从 ChatGPT、DeepSeek、Kimi、Google AI Studio 等 AI 对话平台中，选择性地保存回答片段，并通过本地数据库进行智能检索和管理。
+### 1. 项目简介
+**AI Conversation Curator (ACC)** 是一款浏览器扩展程序，旨在解决 AI 对话历史冗长、难以检索的痛点。该系统允许用户从 ChatGPT、DeepSeek、Kimi、AI Studio 等 AI 对话平台中，选择性地保存回答片段，并通过本地数据库进行智能检索和管理。
 
 本项目为**澳门科技大学 (MUST)** 《软件工程》课程开发项目。
 
-### ✨ 核心功能
-*   **选择性保存：** 提供两种保存模式：
-    1.  **气泡内保存：** 点击注入在 AI 回复气泡底部的自定义按钮，保存完整回答（保留 Markdown 格式）。
-    2.  **划词保存：** 选中文本后右下角出现悬浮球，精准保存所需的特定片段。
-*   **本地存储，隐私优先：** 零云端依赖。所有数据均通过 `IndexedDB` 安全地持久化存储在本地。
-*   **智能溯源定位：** 一键点击“来源(Source)”即可跳回原始对话。采用多级降级定位策略（官方ID -> DOM节点索引 -> DNA文字哈希匹配），并伴有高亮闪烁效果。
-*   **强大的仪表盘管理：**
-    *   支持全文与关键词模糊搜索。
-    *   卡片式网格布局，支持长文本的展开/收起预览。
-    *   支持批量勾选删除、一键清空。
-    *   支持自定义修改保存记录的标题。
-*   **用户与设置系统：**
-    *   模拟注册/登录系统，支持仪表盘锁屏功能。
-    *   个人资料管理（修改头像、昵称、性别）。
-    *   个性化 UI：深色/浅色模式切换，全局字号滑动无极调节。
-    *   内置网络延迟测速小工具。
+### 2. 核心功能
+*   **选择性保存：**
+    *   通过注入在每个回答下方的“保存到ACC”按钮，保存完整的AI回复（保留Markdown格式）。
+    *   选中文本后，使用出现的“保存所选”悬浮按钮，精准保存特定片段。
+*   **本地数据持久化：** 所有数据均存储于本地 IndexedDB，确保用户隐私安全，无任何云端依赖。
+*   **智能溯源定位：** 每个卡片上的“来源”按钮可一键跳回原始对话。该功能会自动滚动到文本的初始位置并施加临时高亮。
+*   **仪表盘管理：**
+    *   一个用于查看所有已存条目的综合性仪表盘。
+    *   支持全文搜索和关键词检索。
+    *   允许用户展开内容、编辑标题和删除条目。
+    *   包含批量选择和删除多项条目的功能。
+*   **用户及界面设置：**
+    *   完整的用户认证系统，包含注册、登录和屏幕锁定功能。
+    *   账号管理功能，包括账户切换和注销。
+    *   界面自定义选项，如主题（明亮/暗黑模式）和字体大小调整。
+    *   一个用于网络速度测量的内置工具。
 
-### 🛠 技术栈
-| 模块 | 技术与实现方案 |
+### 3. 技术架构
+| 模块 | 技术方案 |
 | :--- | :--- |
-| **核心框架** | Manifest V3 浏览器扩展标准 |
-| **开发语言** | 原生 JavaScript (ES6+), HTML5, CSS3 (轻量化，无重度框架依赖) |
-| **本地数据库** | IndexedDB (通过 Promise 异步 API 封装) |
-| **后台运行** | Service Worker (`background.js`) 负责数据事务与跨域消息路由 |
-| **DOM 交互** | 利用 `MutationObserver` 监听动态 SPA 页面 (`content-script.js`) 解决重复注入问题 |
+| **框架** | Manifest V3 浏览器扩展标准 |
+| **语言** | JavaScript ES6+ (轻量级，原生JS，无重度框架依赖) |
+| **数据库** | IndexedDB，并使用基于Promise的封装器处理异步事务。 |
+| **后台脚本** | Service Worker 架构，用于数据处理和消息路由。 |
+| **内容脚本** | DOM监听器和 `MutationObserver`，用于在动态单页应用(SPA)中注入UI元素。 |
 
-### 🚀 安装指南
-1. 将本项目克隆或下载到本地解压。
-2. 打开 Google Chrome 或 Edge 浏览器，在地址栏输入 `chrome://extensions/`。
-3. 开启右上角的 **“开发者模式” (Developer mode)**。
-4. 点击左上角的 **“加载已解压的扩展程序” (Load unpacked)**。
-5. 选择包含 `manifest.json` 文件的本项目文件夹。
-6. 在浏览器右上角扩展栏将 ACC 插件固定 (Pin)，方便随时使用。
+### 4. 安装指南
+1. 克隆或下载此代码仓库。
+2. 打开 Chrome 浏览器并访问 `chrome://extensions/`。
+3. 在页面右上角启用“开发者模式”。
+4. 点击“加载已解压的扩展程序”，并选择本项目的根目录（包含 `manifest.json` 的文件夹）。
+5. 将扩展程序固定到工具栏以便访问。
 
-### 📸 功能展示
+### 5. 插件使用展示
 
-#### 1. 注册与登录
-密码要求：至少 8 个字符，且必须包含大写字母。
+<br>
 
-![注册与登录](docs/images/login_register.jpg)
-*(注：请在 `docs/images/` 文件夹下放置注册与登录页面的截图，并确保文件名为 `login_register.jpg`)*
+**图 1: 注册与登录**
+*   系统提供了用户账户注册和登录界面。密码策略要求至少8个字符，并包含一个大写字母。
 
-#### 2. 文本选择与保存
-支持直接保存整段回答，或通过选中文本后弹出的悬浮按钮进行精准保存。
+![图 1: 注册与登录界面](docs/images/login_register.jpg)
+*(请在此处上传截图，并命名为 `login_register.jpg`)*
 
-![保存文本](docs/images/saving_text.jpg)
-*(注：请在 `docs/images/` 文件夹下放置聊天内保存与划词保存的截图，并确保文件名为 `saving_text.jpg`)*
+<br>
 
-#### 3. 仪表盘与批量操作
-展示保存的网格卡片，支持重命名标题。可勾选多个卡片进行批量删除，或清空数据库。
+**图 2: 文本选择与保存**
+*   用户可通过点击注入在AI回复中的按钮来保存内容，或在选择文本后使用悬浮按钮进行保存。
 
-![仪表盘管理](docs/images/dashboard_management.jpg)
-*(注：请在 `docs/images/` 文件夹下放置仪表盘网格及批量操作截图，并确保文件名为 `dashboard_management.jpg`)*
+![图 2: 保存功能](docs/images/saving_text.jpg)
+*(请在此处上传截图，并命名为 `saving_text.jpg`)*
 
-#### 4. 智能溯源定位
-在仪表盘点击卡片的“Source”按钮，会自动跳转到原网页，滚动至文本初始位置，并施加亮黄色高亮动画。
+<br>
 
-![溯源定位](docs/images/source_tracing.jpg)
-*(注：请在 `docs/images/` 文件夹下放置网页跳转与高亮定位的截图，并确保文件名为 `source_tracing.jpg`)*
+**图 3: 用于内容管理的仪表盘**
+*   仪表盘展示所有已存条目。用户可以编辑标题、搜索内容，并执行批量删除操作。
 
-#### 5. 个性化设置（主题与字号）
-支持网络测速，提供一键切换深色模式 (Dark Mode)，以及滑块控制全局界面字体大小。
+![图 3: 仪表盘与批量操作](docs/images/dashboard_management.jpg)
+*(请在此处上传截图，并命名为 `dashboard_management.jpg`)*
 
-![设置与主题](docs/images/settings_theme.jpg)
-*(注：请在 `docs/images/` 文件夹下放置暗黑模式与设置页面的截图，并确保文件名为 `settings_theme.jpg`)*
+<br>
 
-#### 6. 锁屏与账号切换
-支持锁定仪表盘保护隐私，或注销切换模拟账号。
+**图 4: 来源重定向与高亮**
+*   点击“来源”按钮会将用户重定向至原始网页，滚动到已存内容的位置，并应用视觉高亮效果。
 
-![锁屏界面](docs/images/lock_screen.jpg)
-*(注：请在 `docs/images/` 文件夹下放置锁屏页面的截图，并确保文件名为 `lock_screen.jpg`)*
+![图 4: 溯源与高亮](docs/images/source_tracing.jpg)
+*(请在此处上传截图，并命名为 `source_tracing.jpg`)*
+
+<br>
+
+**图 5: 界面自定义**
+*   设置面板允许用户在明亮和暗黑主题间切换，调整全局字体大小，并测量网络速度。
+
+![图 5: 主题与字体设置](docs/images/settings_theme.jpg)
+*(请在此处上传截图，并命名为 `settings_theme.jpg`)*
+
+<br>
+
+**图 6: 锁屏与账户管理**
+*   应用包含一个用于保护隐私的锁屏界面，并允许用户在不同账户间切换。
+
+![图 6: 锁屏界面](docs/images/lock_screen.jpg)
+*(请在此处上传截图，并命名为 `lock_screen.jpg`)*
 
 
 ### 📄 License
