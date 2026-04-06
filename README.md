@@ -19,7 +19,7 @@ Course Projects
 <h2 id="english">🇺🇸 English</h2>
 
 ### 📖 Abstract
-The **AI Conversation Curator (ACC)** (Project Name: AI Response Manager) is a browser extension designed to address the pain points of lengthy and difficult-to-retrieve AI conversation histories. The system allows users to selectively save answer fragments from AI dialogue platforms (such as ChatGPT, DeepSeek, Kimi, Google AI Studio, etc.) and intelligently retrieve and manage them through a local database.
+**AI Conversation Curator (ACC)** (Project Name: AI Response Manager) is a browser extension designed to address the pain points of lengthy and difficult-to-retrieve AI conversation histories. The system allows users to selectively save answer fragments from AI dialogue platforms (such as ChatGPT, DeepSeek, Kimi, Google AI Studio, etc.) and intelligently retrieve and manage them through a local database.
 
 Developed as a Software Engineering project at the **Macau University of Science and Technology (MUST)**.
 
