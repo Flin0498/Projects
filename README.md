@@ -5,11 +5,11 @@
 [![Vanilla JS](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](#)
 [![IndexedDB](https://img.shields.io/badge/Database-IndexedDB-blue?style=flat-square)](#)
 
-[English](#english) | [Simplified Chinese](#simplified-chinese)
+[English](#English) | [Simplified Chinese](#simplified-chinese)
 
 ---
 
-<h2 id="english">🇺🇸 English</h2>
+<h2 id="english">English</h2>
 
 ### 📖 Abstract
 The **AI Conversation Curator (ACC)** (Project Name: AI Response Manager) is a browser extension designed to address the pain points of lengthy and difficult-to-retrieve AI conversation histories. The system allows users to selectively save answer fragments from AI dialogue platforms (such as ChatGPT, DeepSeek, Kimi, Google AI Studio, etc.) and intelligently retrieve and manage them through a local database.
@@ -100,7 +100,7 @@ This project is for educational purposes. (MIT License / MUST Courseware)
 
 ---
 
-<h2 id="simplified-chinese">🇨🇳 简体中文</h2>
+<h2 id="simplified-chinese">简体中文</h2>
 
 ### 📖 项目简介
 **AI Conversation Curator (ACC)**（项目名称：AI Response Manager）是一款浏览器扩展程序，旨在解决 AI 对话历史冗长、难以检索的痛点。该系统允许用户从 ChatGPT、DeepSeek、Kimi、Google AI Studio 等 AI 对话平台中，选择性地保存回答片段，并通过本地数据库进行智能检索和管理。
