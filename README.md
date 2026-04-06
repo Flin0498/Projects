@@ -38,9 +38,9 @@ This extension was developed as a project for the 《CS250 Software Engineering�
 | :--- | :--- |
 | **Framework** | Manifest V3 Browser Extension Standard |
 | **Language** | JavaScript ES6+ (Lightweight, native JS with no heavy dependencies) |
-| **Database** | IndexedDB with a Promise-based wrapper for asynchronous transactions. |
-| **Background Script** | Service Worker architecture for data transactions and message routing. |
-| **Content Script** | DOM listeners and `MutationObserver` for injecting UI elements into dynamic Single-Page Applications (SPAs). |
+| **Database** | IndexedDB with a Promise-based wrapper for asynchronous transactions |
+| **Background Script** | Service Worker architecture for data transactions and message routing |
+| **Content Script** | DOM listeners and `MutationObserver` for injecting UI elements into dynamic Single-Page Applications (SPAs) |
 
 ### 4. Installation
 *   Clone or download this repository.
@@ -132,9 +132,9 @@ This extension was developed as a project for the 《CS250 Software Engineering�
 | :--- | :--- |
 | **框架** | Manifest V3 浏览器扩展标准 |
 | **语言** | JavaScript ES6+ (轻量级，原生JS，无重度框架依赖) |
-| **数据库** | IndexedDB，并使用基于Promise的封装器处理异步事务。 |
-| **后台脚本** | Service Worker 架构，用于数据处理和消息路由。 |
-| **内容脚本** | DOM监听器和 `MutationObserver`，用于在动态单页应用(SPA)中注入UI元素。 |
+| **数据库** | IndexedDB，并使用基于Promise的封装器处理异步事务 |
+| **后台脚本** | Service Worker 架构，用于数据处理和消息路由 |
+| **内容脚本** | DOM监听器和 `MutationObserver`，用于在动态单页应用(SPA)中注入UI元素 |
 
 ### 4. 安装指南
 *   克隆或下载此代码仓库。
