@@ -14,7 +14,7 @@
 ### 1. Abstract
 The **AI Conversation Curator (ACC)** is a browser extension that solves the challenge of managing lengthy and difficult-to-retrieve AI conversation histories. It enables users to selectively save answer fragments from various AI dialogue platforms (e.g., ChatGPT, DeepSeek, Kimi, AI Studio) and provides features for intelligent retrieval and management through a local database.
 
-This extension was developed as a project for the <CS250 Software Engineering> course at the **Macau University of Science and Technology (MUST)**.
+This extension was developed as a project for the 《CS250 Software Engineering》course at the **Macau University of Science and Technology (MUST)**.
 
 ### 2. Core Functions
 *   **Selective Saving:**
