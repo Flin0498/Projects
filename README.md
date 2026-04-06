@@ -87,13 +87,6 @@ Lock your dashboard for privacy or switch between mock accounts.
 ![Lock Screen](docs/images/lock_screen.jpg)
 *(Note for uploader: Please place the screenshot of the lock screen UI here and ensure it is named `lock_screen.jpg`)*
 
-### 👨‍💻 Team
-**Macau University of Science and Technology (MUST)**
-*   Liu Yukun
-*   Tao Weihao
-*   Wu Jiawei
-*   Wang Wenxuan
-*   Deng Shen
 
 ### 📄 License
 This project is for educational purposes. (MIT License / MUST Courseware)
