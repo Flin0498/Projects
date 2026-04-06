@@ -1,6 +1,3 @@
-# Projects
-Course Projects
-
 # AI Conversation Curator (ACC) / AI Response Manager 🤖
 
 [![Chrome Extension](https://img.shields.io/badge/Chrome-Extension-4285F4?style=flat-square&logo=google-chrome&logoColor=white)](#)
