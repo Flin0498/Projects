@@ -54,49 +54,44 @@ The **AI Conversation Curator (ACC)** is a browser extension that solves the cha
 **Figure 1: Registration and Login**
 *   The system provides a user interface for account registration and login. Password policies require at least 8 characters, including one uppercase letter.
 
-![Figure 1: Registration and Login Interface](docs/images/login_register.jpg)
-*(Please upload the screenshot here and name it `login_register.jpg`)*
+![Figure 1: Registration and Login Interface](https://github.com/Flin0498/AI_Response_Manager/blob/main/Print-Screen-Example/login_register.jpg)
 
 <br>
 
 **Figure 2: Text Selection and Saving**
 *   Users can save content either by clicking the button injected into the AI response or by using the floating button after selecting text.
 
-![Figure 2: Saving Features](docs/images/saving_text.jpg)
-*(Please upload the screenshot here and name it `saving_text.jpg`)*
+![Figure 2: Saving Features](https://github.com/Flin0498/AI_Response_Manager/blob/main/Print-Screen-Example/saving_text.jpg)
 
 <br>
 
 **Figure 3: Dashboard for Content Management**
 *   The dashboard displays all saved entries. Users can edit titles, search for content, and perform batch deletion operations.
 
-![Figure 3: Dashboard and Batch Operations](docs/images/dashboard_management.jpg)
-*(Please upload the screenshot here and name it `dashboard_management.jpg`)*
+![Figure 3-1: Dashboard and Batch Operations 1](https://github.com/Flin0498/AI_Response_Manager/blob/main/Print-Screen-Example/dashboard_management_1.jpg)
+![Figure 3-2: Dashboard and Batch Operations 2](https://github.com/Flin0498/AI_Response_Manager/blob/main/Print-Screen-Example/dashboard_management_2.jpg)
 
 <br>
 
 **Figure 4: Source Redirection and Highlighting**
 *   Clicking the 'Source' button redirects the user to the original webpage, scrolls to the saved content, and applies a visual highlight.
 
-![Figure 4: Source Tracing and Highlighting](docs/images/source_tracing.jpg)
-*(Please upload the screenshot here and name it `source_tracing.jpg`)*
+![Figure 4-1: Source Tracing and Highlighting 1](https://github.com/Flin0498/AI_Response_Manager/blob/main/Print-Screen-Example/source_tracing_1.jpg)
+![Figure 4-2: Source Tracing and Highlighting 2](https://github.com/Flin0498/AI_Response_Manager/blob/main/Print-Screen-Example/source_tracing_2.jpg)
 
 <br>
 
 **Figure 5: UI Customization**
 *   The settings panel allows users to switch between light and dark themes, adjust the global font size, and measure network speed.
 
-![Figure 5: Theme and Font Settings](docs/images/settings_theme.jpg)
-*(Please upload the screenshot here and name it `settings_theme.jpg`)*
+![Figure 5: Theme and Font Settings](https://github.com/Flin0498/AI_Response_Manager/blob/main/Print-Screen-Example/settings_theme.jpg)
 
 <br>
 
 **Figure 6: Lock Screen and Account Management**
 *   The application includes a lock screen for privacy and allows users to switch between different accounts.
 
-![Figure 6: Lock Screen Interface](docs/images/lock_screen.jpg)
-*(Please upload the screenshot here and name it `lock_screen.jpg`)*
-
+![Figure 6: Lock Screen Interface](https://github.com/Flin0498/AI_Response_Manager/blob/main/Print-Screen-Example/lock_screen.jpg)
 
 ---
 
