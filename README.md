@@ -89,9 +89,11 @@ The **AI Conversation Curator (ACC)** is a browser extension that solves the cha
 <br>
 
 **Figure 6: Lock Screen and Account Management**
-*   The application includes a lock screen for privacy and allows users to switch between different accounts.
+*   The application includes a lock screen for privacy and allows users to switch between different accounts; Users can also customise their name and gender, and upload a profile picture.
 
-![Figure 6: Lock Screen Interface](https://github.com/Flin0498/AI_Response_Manager/blob/main/Print-Screen-Example/lock_screen.jpg)
+![Figure 6-1: Lock Screen Interface](https://github.com/Flin0498/AI_Response_Manager/blob/main/Print-Screen-Example/lock_screen.jpg)
+![Figure 6-2: Customise_and_Upload 1](https://github.com/Flin0498/AI_Response_Manager/blob/main/Print-Screen-Example/customise_and_upload_1.jpg)
+![Figure 6-3: Customise_and_Upload 2](https://github.com/Flin0498/AI_Response_Manager/blob/main/Print-Screen-Example/customise_and_upload_2.jpg)
 
 ---
 
@@ -175,6 +177,9 @@ The **AI Conversation Curator (ACC)** is a browser extension that solves the cha
 <br>
 
 **图 6: 锁屏与账户管理**
-*   应用包含一个用于保护隐私的锁屏界面，并允许用户在不同账户间切换。
+*   应用包含一个用于保护隐私的锁屏界面，并允许用户在不同账户间切换；用户亦可以自定义名字和性别，以及上传头像。
 
-![图 6: 锁屏界面](https://github.com/Flin0498/AI_Response_Manager/blob/main/Print-Screen-Example/lock_screen.jpg)
+![图 6-1: 锁屏界面](https://github.com/Flin0498/AI_Response_Manager/blob/main/Print-Screen-Example/lock_screen.jpg)
+![图 6-2: 定制和上传 1](https://github.com/Flin0498/AI_Response_Manager/blob/main/Print-Screen-Example/customise_and_upload_1.jpg)
+![图 6-3: 定制和上传 2](https://github.com/Flin0498/AI_Response_Manager/blob/main/Print-Screen-Example/customise_and_upload_2.jpg)
+
