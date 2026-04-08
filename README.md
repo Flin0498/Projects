@@ -95,7 +95,6 @@ The **AI Conversation Curator (ACC)** is a browser extension that solves the cha
 
 ---
 
-
 <h2 id="simplified-chinese">简体中文</h2>
 
 ### 1. 项目简介
@@ -141,45 +140,41 @@ The **AI Conversation Curator (ACC)** is a browser extension that solves the cha
 **图 1: 注册与登录**
 *   系统提供了用户账户注册和登录界面。密码策略要求至少8个字符，并包含一个大写字母。
 
-![图 1: 注册与登录界面](docs/images/login_register.jpg)
-*(请在此处上传截图，并命名为 `login_register.jpg`)*
+![图 1: 注册与登录界面](https://github.com/Flin0498/AI_Response_Manager/blob/main/Print-Screen-Example/login_register.jpg)
 
 <br>
 
 **图 2: 文本选择与保存**
 *   用户可通过点击注入在AI回复中的按钮来保存内容，或在选择文本后使用悬浮按钮进行保存。
 
-![图 2: 保存功能](docs/images/saving_text.jpg)
-*(请在此处上传截图，并命名为 `saving_text.jpg`)*
+![图 2: 保存功能](https://github.com/Flin0498/AI_Response_Manager/blob/main/Print-Screen-Example/saving_text.jpg)
 
 <br>
 
 **图 3: 用于内容管理的仪表盘**
 *   仪表盘展示所有已存条目。用户可以编辑标题、搜索内容，并执行批量删除操作。
 
-![图 3: 仪表盘与批量操作](docs/images/dashboard_management.jpg)
-*(请在此处上传截图，并命名为 `dashboard_management.jpg`)*
+![图 3-1: 仪表盘与批量操作 1](https://github.com/Flin0498/AI_Response_Manager/blob/main/Print-Screen-Example/dashboard_management_1.jpg)
+![图 3-2: 仪表盘与批量操作 2](https://github.com/Flin0498/AI_Response_Manager/blob/main/Print-Screen-Example/dashboard_management_2.jpg)
 
 <br>
 
 **图 4: 来源重定向与高亮**
 *   点击“来源”按钮会将用户重定向至原始网页，滚动到已存内容的位置，并应用视觉高亮效果。
 
-![图 4: 溯源与高亮](docs/images/source_tracing.jpg)
-*(请在此处上传截图，并命名为 `source_tracing.jpg`)*
+![图 4-1: 溯源与高亮 1](https://github.com/Flin0498/AI_Response_Manager/blob/main/Print-Screen-Example/source_tracing_1.jpg)
+![图 4-2: 溯源与高亮 2](https://github.com/Flin0498/AI_Response_Manager/blob/main/Print-Screen-Example/source_tracing_2.jpg)
 
 <br>
 
 **图 5: 界面自定义**
 *   设置面板允许用户在明亮和暗黑主题间切换，调整全局字体大小，并测量网络速度。
 
-![图 5: 主题与字体设置](docs/images/settings_theme.jpg)
-*(请在此处上传截图，并命名为 `settings_theme.jpg`)*
+![图 5: 主题与字体设置](https://github.com/Flin0498/AI_Response_Manager/blob/main/Print-Screen-Example/settings_theme.jpg)
 
 <br>
 
 **图 6: 锁屏与账户管理**
 *   应用包含一个用于保护隐私的锁屏界面，并允许用户在不同账户间切换。
 
-![图 6: 锁屏界面](docs/images/lock_screen.jpg)
-*(请在此处上传截图，并命名为 `lock_screen.jpg`)*
+![图 6: 锁屏界面](https://github.com/Flin0498/AI_Response_Manager/blob/main/Print-Screen-Example/lock_screen.jpg)
