@@ -5,7 +5,7 @@
 [![Vanilla JS](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](#)
 [![IndexedDB](https://img.shields.io/badge/Database-IndexedDB-blue?style=flat-square)](#)
 
-[English](#english) | [Simplified Chinese](#simplified-chinese)
+[English](#english) | [简体中文](#简体中文)
 
 ---
 
